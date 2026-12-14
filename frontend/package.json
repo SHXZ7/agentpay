@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && next dev -p 3000",
-    "build": "node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && next start"
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.3",
