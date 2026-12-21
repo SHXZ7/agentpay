@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
-    "dev": "node initiate && concurrently -n \"BACKEND,FRONTEND\" -c \"magenta,cyan\" \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "node initiate && cd backend && npm run dev",
-    "dev:frontend": "node initiate && cd frontend && npm run dev",
-    "start:backend": "node initiate && cd backend && npm start",
-    "start:frontend": "node initiate && cd frontend && npm run dev"
+    "dev": "node initiate && node initiate && concurrently -n \"BACKEND,FRONTEND\" -c \"magenta,cyan\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node initiate && node initiate && cd backend && npm run dev",
+    "dev:frontend": "node initiate && node initiate && cd frontend && npm run dev",
+    "start:backend": "node initiate && node initiate && cd backend && npm start",
+    "start:frontend": "node initiate && node initiate && cd frontend && npm run dev"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
